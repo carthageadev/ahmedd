@@ -4,7 +4,7 @@
 
 # ahmedd.is-a.dev
 
-A portfolio experiment designed with the philosophy that sometimes, simplicity works fine too.
+A portfolio experiment designed with the philosophy that sometimes, simplicity works fine.
 
 This project features an Apple-inspired liquid glass dock component, a custom UI experiment crafted for this space.
 
